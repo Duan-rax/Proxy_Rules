@@ -1,0 +1,11 @@
+payload:
+  - tracking.miui.com # 小米统计
+  - tracking.intl.miui.com # 国际版小米统计
+  - +.mistat.xiaomi.com # 小米统计域及子域，包含 data.mistat.xiaomi.com
+  - mqs-log.miui.com # MQSAS 诊断日志
+  - event-log.cnbj1.mi-fds.com # MiSight 事件日志与配置
+  - detection-aigc.engine.miui.com # AI 通话反诈
+  - fraud-detection.engine.miui.com # 反诈及 NFC 配置
+  - flash.sec.miui.com # 安全中心风控与配置
+  - dm.wo.com.cn # 联通设备注册
+  - gateway-papa.cloud.weizhi.com # 紧急报警辅助服务
